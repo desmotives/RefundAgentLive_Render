@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: refundagent2
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.render.txt
+    startCommand: gunicorn render_app:app --workers 1 --threads 1 --timeout 60 --bind 0.0.0.0:$PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: REFUND_ENGINE
+        value: builtin
+      - key: DEMO_FAULTS
+        value: "1"

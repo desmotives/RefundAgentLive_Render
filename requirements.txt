@@ -1,0 +1,5 @@
+# Workflow engine and persistent checkpoints
+langgraph>=0.3
+langgraph-checkpoint-sqlite>=2.0
+# Reviewer web interface
+Flask>=3.0

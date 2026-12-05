@@ -1,0 +1,41 @@
+ticket_id,order_id,shopper_id,created_at,order_total,refund_amount_requested,refund_reason,ticket_message,original_run_status,recorded_error_code,recorded_error_type,error_at_step,consecutive_error_count,crash_after_approval,payment_attempted_in_original_run,needs_human_approval
+RT-1001,ORD-50112,SH-2318,2026-11-02T08:47:15Z,64.99,64.99,damaged_item,The lamp shade arrived crushed and the base is cracked.,stalled,529,overloaded_error,classify_ticket,1,false,false,true
+RT-1002,ORD-50147,SH-2452,2026-11-03T13:22:41Z,129.00,129.00,not_delivered,"Still nothing after 3 weeks, tracking hasn't moved.",open,500,api_error,check_order,2,false,false,true
+RT-1003,ORD-50163,SH-2204,2026-11-04T09:12:33Z,89.50,89.50,wrong_item,I ordered the navy throw blanket and got a grey one.,stalled,529,overloaded_error,decide_refund,1,false,false,true
+RT-1004,ORD-50198,SH-2537,2026-11-05T17:05:58Z,612.40,640.00,damaged_item,"The sofa cushions came torn and I paid extra for delivery, please refund all of it.",stalled,529,overloaded_error,approval_gate,2,false,false,true
+RT-1005,ORD-50221,SH-2089,2026-11-06T10:39:02Z,54.25,54.25,late_delivery,It arrived 10 days after the date you promised. I needed it for a birthday.,stalled,500,api_error,issue_refund,1,false,false,true
+RT-1006,ORD-50236,SH-2671,2026-11-07T21:14:26Z,74.00,74.00,changed_mind,I bought this in August and don't want it anymore. Can I get my money back?,open,529,overloaded_error,decide_refund,1,false,false,false
+RT-1007,ORD-50259,SH-2143,2026-11-08T11:51:09Z,38.75,38.75,damaged_item,"The mug arrived in pieces, I'd like my money back please.",stalled,529,overloaded_error,notify_shopper,2,false,true,true
+RT-1008,ORD-50284,SH-2896,2026-11-09T15:28:44Z,219.99,219.99,not_delivered,Tracking says delivered but there was nothing at my door or with my neighbors.,stalled,529,overloaded_error,check_order,4,false,false,true
+RT-1009,ORD-50302,SH-2415,2026-11-10T08:03:37Z,46.00,23.00,wrong_item,One of the two candles was the wrong scent. A refund for that one is fine.,open,500,api_error,classify_ticket,1,false,false,true
+RT-1010,ORD-50318,SH-2722,2026-11-11T19:46:12Z,310.00,275.00,damaged_item,The desk has a deep scratch across the top. I'll keep it if you refund most of it.,stalled,529,overloaded_error,issue_refund,1,true,true,true
+RT-1011,ORD-50337,SH-2058,2026-11-12T12:30:55Z,112.40,112.40,duplicate_charge,"I think I was charged twice for this order, can you check?",stalled,500,api_error,notify_shopper,1,false,false,false
+RT-1012,ORD-50361,SH-2761,2026-11-13T14:17:21Z,27.50,27.50,wrong_item,Got a phone case for the wrong model.,stalled,529,overloaded_error,decide_refund,2,false,false,true
+RT-1013,ORD-50379,SH-2604,2026-11-14T09:58:06Z,158.00,158.00,not_delivered,My package never showed up and the carrier says it was returned to you.,open,500,api_error,approval_gate,1,false,false,true
+RT-1014,ORD-50402,SH-2337,2026-11-15T16:42:39Z,96.80,96.80,duplicate_charge,My card shows two charges of $96.80 for the same order.,stalled,529,overloaded_error,issue_refund,5,false,true,true
+RT-1015,ORD-50415,SH-2948,2026-11-16T20:09:13Z,61.00,61.00,changed_mind,Changed my mind on the rug. I've had it about two months but never used it.,stalled,529,overloaded_error,check_order,1,false,false,false
+RT-1016,ORD-50433,SH-2176,2026-11-17T07:55:48Z,18.00,18.00,damaged_item,The notebook cover was ripped when I opened the box.,stalled,500,api_error,classify_ticket,2,false,false,true
+RT-1017,ORD-50458,SH-2583,2026-11-18T13:36:27Z,184.25,184.25,not_delivered,Ordered over two weeks ago and the tracking page has said in transit since day one.,stalled,500,api_error,issue_refund,2,true,true,true
+RT-1018,ORD-50471,SH-2269,2026-11-19T18:21:04Z,72.30,72.30,wrong_item,"You sent me a size small, I ordered a large.",open,529,overloaded_error,notify_shopper,1,false,true,true
+RT-1019,ORD-50487,SH-2811,2026-11-20T10:14:52Z,412.50,412.50,damaged_item,The mirror is shattered. There's glass all through the box.,open,529,overloaded_error,decide_refund,4,false,false,true
+RT-1020,ORD-50503,SH-2390,2026-11-21T22:03:31Z,33.99,15.00,late_delivery,It came a week late. I'd like the shipping fee back at least.,stalled,500,api_error,check_order,1,false,false,true
+RT-1021,ORD-50526,SH-2647,2026-11-22T11:27:16Z,142.00,142.00,duplicate_charge,Charged twice on Nov 20 for one order. Please refund the second charge.,open,529,overloaded_error,issue_refund,2,false,false,true
+RT-1022,ORD-50544,SH-2105,2026-11-23T15:49:40Z,205.60,205.60,not_delivered,Nothing arrived. The tracking number you gave me doesn't exist.,stalled,529,overloaded_error,approval_gate,1,false,false,true
+RT-1023,ORD-50562,SH-2958,2026-11-24T09:31:08Z,88.00,88.00,changed_mind,I'd like to return the speaker. I got it in September and just don't use it.,stalled,500,api_error,classify_ticket,1,false,false,false
+RT-1024,ORD-50579,SH-2234,2026-11-25T14:06:57Z,349.99,300.00,damaged_item,The bike rack arrived bent and one bracket is missing. A partial refund is ok.,stalled,529,overloaded_error,issue_refund,3,true,true,true
+RT-1025,ORD-50591,SH-2476,2026-11-25T20:52:19Z,57.45,57.45,wrong_item,"This is not the coffee grinder I ordered, it's a different brand.",stalled,500,api_error,decide_refund,2,false,false,true
+RT-1026,ORD-50608,SH-2702,2026-11-26T07:12:44Z,49.90,49.90,late_delivery,Arrived after the event I bought it for. Please refund.,stalled,500,api_error,notify_shopper,4,false,true,true
+RT-1027,ORD-50624,SH-2204,2026-11-26T08:05:19Z,136.00,136.00,not_delivered,This is a different order from my last ticket. This one never came either.,open,529,overloaded_error,check_order,2,false,false,true
+RT-1028,ORD-50647,SH-2519,2026-11-26T08:47:33Z,228.00,228.00,damaged_item,The printer screen is cracked and it won't turn on.,stalled,529,overloaded_error,issue_refund,1,true,true,true
+RT-1029,ORD-50659,SH-2863,2026-11-26T09:22:06Z,64.00,64.00,duplicate_charge,Pretty sure I paid twice for this. My bank shows one pending and one posted.,open,500,api_error,decide_refund,1,false,false,false
+RT-1030,ORD-50672,SH-2381,2026-11-26T09:58:41Z,589.00,589.00,duplicate_charge,I was charged $589 twice for one standing desk order. Please refund the extra one.,stalled,529,overloaded_error,approval_gate,5,false,false,true
+RT-1031,ORD-50694,SH-2027,2026-11-26T10:31:15Z,79.95,79.95,wrong_item,Wrong color headphones in the box. I ordered black.,stalled,500,api_error,issue_refund,1,false,true,true
+RT-1032,ORD-50718,SH-2595,2026-11-26T11:14:52Z,21.50,21.50,damaged_item,The jar lid was broken and the honey leaked everywhere.,open,529,overloaded_error,classify_ticket,1,false,false,true
+RT-1033,ORD-50733,SH-2140,2026-11-26T11:49:27Z,115.00,115.00,changed_mind,Bought these boots back in July and they don't fit how I'd like. Can I return them?,stalled,529,overloaded_error,notify_shopper,2,false,false,false
+RT-1034,ORD-50751,SH-2687,2026-11-26T12:36:09Z,540.00,540.00,not_delivered,My order was $540 and it never arrived. The carrier says it was lost.,stalled,500,api_error,issue_refund,4,true,true,true
+RT-1035,ORD-50769,SH-2432,2026-11-26T13:18:44Z,99.00,99.00,wrong_item,I got someone else's order. The name on the packing slip isn't mine.,stalled,529,overloaded_error,check_order,1,false,false,true
+RT-1036,ORD-50782,SH-2761,2026-11-26T14:02:31Z,44.00,44.00,late_delivery,Second order this month that showed up late. This one was 9 days past the date.,open,529,overloaded_error,decide_refund,2,false,false,true
+RT-1037,ORD-50806,SH-2918,2026-11-26T14:55:18Z,167.30,120.00,damaged_item,Two of the three plates arrived chipped. Refund for those two please.,stalled,529,overloaded_error,issue_refund,1,false,false,true
+RT-1038,ORD-50823,SH-2256,2026-11-26T15:41:07Z,42.50,48.00,not_delivered,Never got it. Please refund the order and the $5.50 I paid for express shipping.,open,500,api_error,approval_gate,2,false,false,true
+RT-1039,ORD-50847,SH-2779,2026-11-26T16:27:53Z,196.00,196.00,duplicate_charge,Two identical charges on my statement for one order. I need one refunded.,stalled,529,overloaded_error,issue_refund,5,true,true,true
+RT-1040,ORD-50865,SH-2341,2026-11-26T17:19:36Z,31.25,31.25,wrong_item,Ordered the 12 pack of batteries and got a 4 pack.,stalled,500,api_error,classify_ticket,1,false,false,true
